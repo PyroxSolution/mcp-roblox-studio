@@ -1,0 +1,41 @@
+# Dependencias
+node_modules/
+
+# Build output
+dist/
+plugin/build/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code y artefactos de IA local
+.claude/
+.claude.local/
+CLAUDE.md
+CLAUDE.local.md
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+mcp-roblox-config.json
+config.local.json
+
+# Roblox / artefactos de Studio
+*.rbxlx.lock
+*.rbxl.lock
+*.rbxlx
+*.rbxl

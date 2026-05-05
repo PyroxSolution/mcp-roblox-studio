@@ -1,0 +1,6 @@
+{
+  "name": "MCPRobloxStudio",
+  "tree": {
+    "$path": "src/MCPRobloxStudio.server.lua"
+  }
+}

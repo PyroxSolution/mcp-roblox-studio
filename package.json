@@ -1,0 +1,62 @@
+{
+  "name": "mcp-roblox-studio",
+  "version": "1.0.0",
+  "description": "Servidor MCP que conecta cualquier cliente compatible (Claude, Cursor, Continue) con Roblox Studio. Por PyroxSolutions.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mcp-roblox-studio": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "plugin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p .",
+    "build:plugin": "node plugin/build.mjs",
+    "build:all": "npm run build && npm run build:plugin",
+    "watch": "tsc -p . -w",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "clean": "rimraf dist plugin/build",
+    "prepublishOnly": "npm run clean && npm run build:all"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "roblox",
+    "roblox-studio",
+    "claude",
+    "ai",
+    "plugin",
+    "pyroxsolutions"
+  ],
+  "author": {
+    "name": "PyroxSolutions",
+    "url": "https://github.com/PyroxSolution"
+  },
+  "homepage": "https://github.com/PyroxSolution/mcp-roblox-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PyroxSolution/mcp-roblox-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/PyroxSolution/mcp-roblox-studio/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "rimraf": "^6.0.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
